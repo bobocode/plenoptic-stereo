@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "plenoptic-stereo"
+version = "0.1.0"
+description = "Plenoptic 3D Vision System — multi-modal, multi-baseline deep stereo for industrial robotics"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "Pillow>=9.0",
+]
+
+[project.optional-dependencies]
+exr = ["OpenEXR", "Imath"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["plenoptic*"]
